@@ -1,0 +1,120 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.split {
+  display: flex;
+  gap: 1rem;
+  height: 90vh;
+  padding: 1rem;
+  box-sizing: border-box;
+  /* allow wrapping to stacked layout when columns become too narrow */
+  flex-wrap: wrap;
+  align-items: stretch;
+}
+
+/* On wide screens make the split container span the full viewport width */
+@media (min-width: 600px) {
+  .split {
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
+    margin-right: calc(50% - 50vw);
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}
+
+.card {
+  flex: 1 1 45%; /* try to keep two columns; shrink if needed */
+  min-width: 280px; /* keep split until each column < 280px */
+}
+
+.card button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+  box-sizing: border-box;
+  color: white;
+  width: 100%;
+  height: 80vh;
+  border: none;
+  border-radius: 8px;
+}
+
+.card input {
+  font-size: clamp(1rem, 2.5vw, 2rem);
+  width: 90%;
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+.card .count {
+  width: 2ch;
+  font-variant-numeric: tabular-nums;
+  font-size: clamp(3rem, 10vw, 10rem);
+  padding: 1rem;
+  text-align: center;
+}
+
+/* if the viewport is narrow, stack cards and shrink buttons further */
+@media (max-width: 600px) {
+  .split {
+    flex-direction: column;
+    height: auto;
+    padding: 0;
+  }
+  .card {
+    min-width: 0;
+    flex-basis: auto;
+    padding: 0;
+  }
+  .card button {
+    height: 40vh;
+    width: 90vw;
+    margin: 0 auto;
+  }
+}
+
+.team-button {
+  background-color: #e20b0b;
+}
+
+.opp-button {
+  background-color: #0b3de2;
+}
+
+.read-the-docs {
+  color: #888;
+}
